@@ -1,5 +1,8 @@
 # Anaconda Remote Installer
 
+> [!IMPORTANT]
+> This project has been replaced by [PSRemoteDeploy](https://github.com/Slade-Bennett/PSRemoteDeploy), which installs Anaconda and other `.exe` or `.msi` software. It is no longer maintained.
+
 A PowerShell script that installs Anaconda on remote Windows machines via PowerShell remoting (WinRM).
 
 ## Requirements
